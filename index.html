@@ -1,0 +1,5455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Coding Leaf</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Top Bar -->
+
+<div class="top-bar bg-dark text-white py-2">
+
+<div class="container d-flex justify-content-between">
+
+<div>
+Blogs | New Batches | Hire From Us
+</div>
+
+<div>
+📞 +91 9876543210
+</div>
+
+</div>
+</div>
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand d-flex align-items-center fw-bold fs-3"
+href="index.html">
+
+<img src="images/logo.png"
+width="50"
+class="me-2">
+
+<span class="text-success">
+Coding Leaf
+</span>
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="dropdown"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<form class="d-flex mx-auto search-box">
+
+<input class="form-control"
+type="search"
+placeholder="Search Courses">
+
+<button class="btn btn-warning">
+Search
+</button>
+
+</form>
+
+<ul class="navbar-nav ms-auto align-items-center">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="courses.html"
+role="button"
+data-bs-toggle="dropdown">
+
+All Courses
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="courses.html">Java Full Stack</a></li>
+
+<li><a class="dropdown-item" href="courses.html">Python Full Stack</a></li>
+
+<li><a class="dropdown-item" href="courses.html">React JS</a></li>
+
+<li><a class="dropdown-item" href="courses.html">DevOps</a></li>
+
+
+</ul>
+
+</li>
+<li class="nav-item">
+<a class="nav-link" href="services.html">
+Services
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">
+About
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="placements.html">
+Placements
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">
+Contact
+</a>
+</li>
+
+<li class="nav-item ms-3">
+
+<a href="login.html"
+class="btn btn-primary px-4">
+
+Login
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+<style>
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial;
+    }
+
+    /* 🔥 Slightly increased size */
+/*    .slider {
+      width: 100%;
+      height: 480px;   /* increased from 420px */
+   /*   overflow: hidden;
+    }
+
+    .slides {
+      display: flex;
+      width: 300%;
+      height: 100%;
+      animation: slide 9s infinite;
+    }
+
+  /*  .slide {
+      width: 100%;
+      height: 480px;
+      flex-shrink: 0;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+
+      padding: 20px;
+      color: white;
+    }
+    
+    /* LEFT TEXT */
+    .java-slide,
+    .ai-slide,
+    .data-slide{
+      padding: 80px 0;
+    }
+    .content {
+      max-width: 500px;
+    }
+
+    .content h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: black;
+      color: rgb(223, 238, 17);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* 🔥 IMAGE FIX (FACE VISIBLE) */
+    .img-box img {
+      width: 2760x;        /* increased size */
+      height: 276px;
+      object-fit: contain; /* IMPORTANT → no cropping */
+    }
+
+    /* BACKGROUNDS */
+    .java { background: linear-gradient(135deg, #ff512f, #dd2476); }
+    .ai { background: linear-gradient(135deg, #1f4037, #99f2c8); }
+    .data { background: linear-gradient(135deg, #1c92d2, #f2fcfe); color: black; }
+
+    /* ANIMATION */
+    @keyframes slide {
+      0% { transform: translateX(0%); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0%); }
+    }
+
+  </style>
+<!-- Slider -->
+
+<div id="courseSlider"
+class="carousel slide carousel-fade"
+data-bs-ride="carousel"
+data-bs-interval="3000">
+
+<div class="carousel-inner">
+
+<!-- SLIDE 1 -->
+<div class="carousel-item active">
+  <div class="slide java-slide">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6 text-white">
+          <h5 class="text-warning fw-bold">Upgrade Your Skills</h5>
+          <h1 class="display-4 fw-bold typing">Java Full Stack</h1>
+          <p>Master Java, Spring Boot & React</p>
+          <a href="#" class="btn btn-warning">ENROLL NOW</a>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <img src="images/banner1.png" class="img-fluid slide-image">
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="carousel-item">
+  <div class="slide ai-slide">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6 text-white">
+          <h5 class="text-warning fw-bold">Future is AI</h5>
+          <h1 class="display-4 fw-bold typing">Generative AI</h1>
+          <p>ChatGPT, Prompt Engineering</p>
+          <a href="#" class="btn btn-light">START LEARNING</a>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <img src="images/banner2.png" class="img-fluid slide-image">
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="carousel-item">
+  <div class="slide data-slide">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6 text-white">
+          <h5 class="text-warning fw-bold">Become Pro</h5>
+          <h1 class="display-4 fw-bold typing">Data Analyst</h1>
+          <p>Excel, SQL, Power BI</p>
+          <a href="#" class="btn btn-warning">JOIN COURSE</a>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <img src="images/banner3.png" class="img-fluid slide-image">
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- Controls -->
+<button class="carousel-control-prev" type="button" data-bs-target="#courseSlider" data-bs-slide="prev">
+  <span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#courseSlider" data-bs-slide="next">
+  <span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+<!-- BOOTSTRAP ICONS -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- UPCOMING COURSES -->
+
+<div class="upcoming-courses">
+
+    <!-- CARD 1 -->
+    <div class="course-card">
+
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+
+            <h3>GenAI</h3>
+
+            <div class="trainer">
+                <i class="bi bi-person-fill"></i>
+                Ravi Kumar
+            </div>
+
+            <div class="date">
+                <i class="bi bi-calendar-event"></i>
+                Start: 20 May 2026
+            </div>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="course-buttons">
+                <button class="enroll-btn">Enroll Now</button>
+
+                <button class="share-btn">
+                    <i class="bi bi-share-fill"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="course-card">
+
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+
+            <h3>Full Stack Java</h3>
+
+            <div class="trainer">
+                <i class="bi bi-person-fill"></i>
+                Suresh Babu
+            </div>
+
+            <div class="date">
+                <i class="bi bi-calendar-event"></i>
+                Start: 25 May 2026
+            </div>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="course-buttons">
+                <button class="enroll-btn">Enroll Now</button>
+
+                <button class="share-btn">
+                    <i class="bi bi-share-fill"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="course-card">
+
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+
+            <h3>Cyber Security</h3>
+
+            <div class="trainer">
+                <i class="bi bi-person-fill"></i>
+                Priya Das
+            </div>
+
+            <div class="date">
+                <i class="bi bi-calendar-event"></i>
+                Start: 28 May 2026
+            </div>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="course-buttons">
+                <button class="enroll-btn">Enroll Now</button>
+
+                <button class="share-btn">
+                    <i class="bi bi-share-fill"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="course-card">
+
+        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+
+            <h3>Playwright</h3>
+
+            <div class="trainer">
+                <i class="bi bi-person-fill"></i>
+                Anil Sharma
+            </div>
+
+            <div class="date">
+                <i class="bi bi-calendar-event"></i>
+                Start: 30 May 2026
+            </div>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="course-buttons">
+                <button class="enroll-btn">Enroll Now</button>
+
+                <button class="share-btn">
+                    <i class="bi bi-share-fill"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+
+
+<style>
+
+/* COURSES SECTION */
+
+.upcoming-courses{
+    width:90%;
+    margin:auto;
+    margin-top:-120px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    position:relative;
+    z-index:100;
+}
+
+.course-card{
+    width:260px;
+    background:#111;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid #00e5ff;
+    box-shadow:0 0 15px rgba(0,229,255,0.4);
+    transition:0.3s;
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+}
+
+.course-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.course-content{
+    padding:15px;
+}
+
+.course-content h3{
+    color:#00e5ff;
+    margin-bottom:12px;
+    text-align:center;
+}
+
+.trainer,
+.date{
+    color:white;
+    margin-bottom:8px;
+    font-size:15px;
+}
+
+.rating{
+    color:gold;
+    margin:10px 0;
+    text-align:center;
+    font-size:18px;
+}
+
+.course-buttons{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+}
+
+.enroll-btn{
+    background:#0066ff;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.share-btn{
+    background:#444;
+    color:white;
+    border:none;
+    width:38px;
+    height:38px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+</style>
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:black;
+    color:white;
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    padding:18px;
+    background:linear-gradient(135deg,#9498a0,#ecedeffa);
+    box-shadow:0 0 15px #00f0ff;
+}
+
+.header h1{
+    margin:0;
+    font-size:20px;
+}
+
+/* HELP + SERVICES */
+.section-title{
+    text-align:center;
+    padding:15px 10px 5px;
+    color:#00f0ff;
+    text-shadow:0 0 10px #00f0ff;
+}
+
+.grid{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    padding:10px;
+}
+
+.card{
+    width:150px;
+    padding:10px;
+    text-align:center;
+    background:rgba(255, 251, 251, 0.726);
+    border:1px solid #00f0ff;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #00f0ff;
+}
+
+.icon{
+    font-size:18px;
+    color:#00f0ff;
+}
+
+/* ROADMAP */
+.roadmap{
+    width:90%;
+    margin:40px auto;
+    position:relative;
+}
+
+/* MAIN LINE */
+.roadmap::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    width:5px;
+    height:100%;
+    background:rgba(0,255,255,0.2);
+    transform:translateX(-50%);
+}
+
+/* FLOWING ENERGY */
+.roadmap::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:-120px;
+    width:5px;
+    height:120px;
+    transform:translateX(-50%);
+    background:linear-gradient(to bottom,transparent,#00f0ff,transparent);
+    animation:flow 2.5s linear infinite;
+    filter:blur(2px);
+}
+
+@keyframes flow{
+    0%{top:-120px; opacity:0;}
+    20%{opacity:1;}
+    100%{top:100%; opacity:0;}
+}
+
+/* STEP */
+.step{
+    display:flex;
+    justify-content:space-between;
+    margin:50px 0;
+    position:relative;
+}
+
+/* BOX */
+.box{
+    width:42%;
+    padding:12px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(0,255,255,0.3);
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #00f0ff;
+}
+
+/* DOT */
+.dot{
+    width:14px;
+    height:14px;
+    background:#00f0ff;
+    border-radius:50%;
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    box-shadow:0 0 15px #00f0ff;
+    animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 5px #00f0ff;}
+    50%{box-shadow:0 0 20px #00f0ff;}
+    100%{box-shadow:0 0 5px #00f0ff;}
+}
+
+.left{text-align:right;}
+.right{text-align:left;}
+
+.footer{
+    text-align:center;
+    padding:10px;
+    font-size:12px;
+    opacity:0.6;
+}
+
+</style>
+</head>
+
+<body>
+  
+
+<!-- HOW CAN WE HELP YOU -->
+<div style="text-align:center; padding:15px; color:#00f0ff; font-size:18px;">
+💡 How Can We Help You
+</div>
+
+<!-- CONTINUOUS SMOOTH SLIDER -->
+<div class="slider">
+  <div class="track">
+    
+    <!-- set 1 -->
+    <div class="item">💻 Software Training</div>
+    <div class="item">📊 Project Training</div>
+    <div class="item">🎯 Weekend Workshops</div>
+    <div class="item">🏢 IT Consulting</div>
+    <div class="item">🏫 Classroom Training</div>
+    <div class="item">🌐 Online Training</div>
+    <div class="item">🏆 Corporate Training</div>
+
+    <!-- set 2 (duplicate for seamless loop) -->
+    <div class="item">💻 Software Training</div>
+    <div class="item">📊 Project Training</div>
+    <div class="item">🎯 Weekend Workshops</div>
+    <div class="item">🏢 IT Consulting</div>
+    <div class="item">🏫 Classroom Training</div>
+    <div class="item">🌐 Online Training</div>
+    <div class="item">🏆 Corporate Training</div>
+
+  </div>
+</div>
+
+<style>
+
+/* WRAPPER */
+.slider{
+    width:100%;
+    overflow:hidden;
+    background:#0b0b0b;
+    padding:10px 0;
+    border-top:1px solid rgba(0,255,255,0.2);
+    border-bottom:1px solid rgba(0,255,255,0.2);
+}
+
+/* TRACK (IMPORTANT FIX FOR SMOOTH LOOP) */
+.track{
+    display:flex;
+    width:max-content;
+    gap:12px;
+    animation:scroll 20s linear infinite;
+    will-change: transform;
+}
+
+/* ITEM */
+.item{
+    flex:0 0 auto;
+    padding:10px 18px;
+    background:rgba(0,255,255,0.08);
+    border:1px solid rgba(0,255,255,0.3);
+    color:#00f0ff;
+    border-radius:20px;
+    font-size:13px;
+    white-space:nowrap;
+    box-shadow:0 0 10px rgba(0,255,255,0.1);
+}
+
+/* SMOOTH INFINITE ANIMATION */
+@keyframes scroll{
+    0%{
+        transform:translateX(0);
+    }
+    100%{
+        transform:translateX(-50%);
+    }
+}
+</style>
+<!-- ROADMAP -->
+<div class="section-title">⚡ AI Learning Roadmap</div>
+<div class="roadmap">
+   <div class="step">
+        <div class="box left">
+            <i class="bi bi-laptop icon"></i><br>
+            Software Training
+        </div>
+        <div class="dot"></div>
+        <div style="width:42%"></div>
+    </div>
+<div class="step">
+        <div style="width:42%"></div>
+        <div class="dot"></div>
+        <div class="box right">
+            <i class="bi bi-diagram-3 icon"></i><br>
+            Project Training
+        </div>
+    </div>
+ <div class="step">
+        <div class="box left">
+            <i class="bi bi-cpu icon"></i><br>
+            AI Integration
+        </div>
+        <div class="dot"></div>
+        <div style="width:42%"></div>
+    </div>
+
+    <div class="step">
+        <div style="width:42%"></div>
+        <div class="dot"></div>
+        <div class="box right">
+            <i class="bi bi-cloud icon"></i><br>
+            Cloud Deployment
+        </div>
+    </div>
+
+</div>
+
+<!-- WHY CHOOSE US -->
+<!-- FANCY WHY CHOOSE CODING LEAF SECTION -->
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+.why-section{
+    background:linear-gradient(135deg,#050505,#0b1d2a);
+    padding:90px 0;
+    overflow:hidden;
+    position:relative;
+}
+
+/* GLOW EFFECT */
+.why-section::before{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:rgba(0,255,255,0.08);
+    border-radius:50%;
+    top:-120px;
+    left:-120px;
+    filter:blur(80px);
+}
+
+.why-section::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:rgba(0,140,255,0.08);
+    border-radius:50%;
+    bottom:-120px;
+    right:-120px;
+    filter:blur(80px);
+}
+
+.why-title{
+    text-align:center;
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:15px;
+    color:white;
+}
+
+.why-subtitle{
+    text-align:center;
+    color:#bdbdbd;
+    margin-bottom:60px;
+    font-size:18px;
+}
+
+.why-card{
+    position:relative;
+    background:rgba(239, 233, 233, 0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:40px 30px;
+    text-align:center;
+    overflow:hidden;
+    transition:0.5s;
+    height:100%;
+}
+
+.why-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 0 30px rgba(0,255,255,0.4);
+    border-color:#00f0ff;
+}
+
+/* TOP GLOW BAR */
+.why-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:4px;
+    background:linear-gradient(to right,#00f0ff,#0066ff);
+    transition:0.5s;
+}
+
+.why-card:hover::before{
+    left:0;
+}
+
+.why-icon{
+    width:90px;
+    height:90px;
+    margin:auto;
+    margin-bottom:25px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#00f0ff,#0066ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:38px;
+    color:white;
+    box-shadow:0 0 25px rgba(0,255,255,0.5);
+}
+
+.why-card h3{
+    color:white;
+    font-size:24px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.why-card p{
+    color:#d0d0d0;
+    font-size:15px;
+    line-height:1.8;
+}
+
+</style>
+
+<section class="why-section">
+
+<div class="container">
+
+<h2 class="why-title">
+Why Choose Coding Leaf?
+</h2>
+
+<p class="why-subtitle">
+Transform your career with industry-ready skills and expert mentorship
+</p>
+
+<div class="row g-4">
+
+<!-- CARD 1 -->
+<div class="col-md-4">
+
+<div class="why-card">
+
+<div class="why-icon">
+<i class="bi bi-code-slash"></i>
+</div>
+
+<h3>Real-Time Projects</h3>
+
+<p>
+Build live projects with practical implementation and industry-level experience.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+<div class="col-md-4">
+
+<div class="why-card">
+
+<div class="why-icon">
+<i class="bi bi-person-workspace"></i>
+</div>
+
+<h3>Expert Trainers</h3>
+
+<p>
+Learn from experienced mentors who worked in top IT companies and startups.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+<div class="col-md-4">
+
+<div class="why-card">
+
+<div class="why-icon">
+<i class="bi bi-briefcase-fill"></i>
+</div>
+
+<h3>Placement Support</h3>
+
+<p>
+Get resume preparation, mock interviews, aptitude training, and placement help.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 4 -->
+<div class="col-md-4">
+
+<div class="why-card">
+
+<div class="why-icon">
+<i class="bi bi-camera-video-fill"></i>
+</div>
+
+<h3>Recorded Sessions</h3>
+
+<p>
+Access recorded classes anytime for revision and flexible learning support.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 5 -->
+<div class="col-md-4">
+
+<div class="why-card">
+
+<div class="why-icon">
+<i class="bi bi-globe2"></i>
+</div>
+
+<h3>Online & Offline</h3>
+
+<p>
+Choose your preferred learning style with classroom and online training modes.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 6 -->
+<div class="col-md-4">
+
+<div class="why-card">
+
+<div class="why-icon">
+<i class="bi bi-award-fill"></i>
+</div>
+
+<h3>Certification</h3>
+
+<p>
+Receive industry-recognized certification after successful course completion.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="courses-section">
+  <div class="container">
+
+    <h1 class="section-title">
+      <span>Our</span> Courses
+    </h1>
+
+    <p class="section-subtitle">
+      Explore new and trending free online courses.
+    </p>
+
+    <div class="course-tabs">
+      <button class="active">Trending</button>
+      <button>Full Stack Courses</button>
+      <button>Job Placement Assistance Programs</button>
+      <button>NASSCOM Approved Courses</button>
+      <button>Internships</button>
+      <button>Certification Courses</button>
+    </div>
+
+    <div class="course-container">
+
+      <!-- CARD 1 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+          <h3>Java Full Stack</h3>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ 4.9
+          </div>
+
+          <div class="course-info">
+            ⏰ Duration: 6 Months
+          </div>
+
+          <div class="course-info">
+            📅 Start Date: 20 May 2026
+          </div>
+
+          <div class="course-buttons">
+            <button class="enroll-btn">Enroll</button>
+            <button class="share-btn">🔗 </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+          <h3>Python Full Stack</h3>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ 5.0
+          </div>
+
+          <div class="course-info">
+            ⏰ Duration: 5 Months
+          </div>
+
+          <div class="course-info">
+            📅 Start Date: 22 May 2026
+          </div>
+
+          <div class="course-buttons">
+            <button class="enroll-btn">Enroll</button>
+            <button class="share-btn">🔗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+          <h3>React JS</h3>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ 4.8
+          </div>
+
+          <div class="course-info">
+            ⏰ Duration: 3 Months
+          </div>
+
+          <div class="course-info">
+            📅 Start Date: 25 May 2026
+          </div>
+
+          <div class="course-buttons">
+            <button class="enroll-btn">Enroll</button>
+            <button class="share-btn">🔗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+          <h3>AWS Cloud</h3>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ 4.7
+          </div>
+
+          <div class="course-info">
+            ⏰ Duration: 2 Months
+          </div>
+
+          <div class="course-info">
+            📅 Start Date: 28 May 2026
+          </div>
+
+          <div class="course-buttons">
+            <button class="enroll-btn">Enroll</button>
+            <button class="share-btn">🔗 </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- EXPLORE MORE BUTTON -->
+<div class="explore-btn-box">
+    <button id="exploreBtn" class="explore-btn">
+        Explore More →
+    </button>
+</div>
+
+<!-- MORE COURSES -->
+<div id="moreCourses" class="more-courses">
+
+    <!-- COURSE 1 -->
+    <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+            <h3>GenAI</h3>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐ 4.9
+            </div>
+
+            <p>⏰ Duration: 6 Months</p>
+            <p>📅 Start Date: 20 May 2026</p>
+
+            <div class="card-buttons">
+                <button class="enroll-btn">Enroll</button>
+                <button class="share-btn">🔗</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- COURSE 2 -->
+    <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+            <h3>Data Science</h3>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐ 4.8
+            </div>
+
+            <p>⏰ Duration: 5 Months</p>
+            <p>📅 Start Date: 21 May 2026</p>
+
+            <div class="card-buttons">
+                <button class="enroll-btn">Enroll</button>
+                <button class="share-btn">🔗</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- COURSE 3 -->
+    <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+            <h3>Cyber Security</h3>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐ 4.8
+            </div>
+
+            <p>⏰ Duration: 4 Months</p>
+            <p>📅 Start Date: 23 May 2026</p>
+
+            <div class="card-buttons">
+                <button class="enroll-btn">Enroll</button>
+                <button class="share-btn">🔗</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- COURSE 4 -->
+    <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="course-content">
+            <h3>DevOps</h3>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐ 4.7
+            </div>
+
+            <p>⏰ Duration: 3 Months</p>
+            <p>📅 Start Date: 24 May 2026</p>
+
+            <div class="card-buttons">
+                <button class="enroll-btn">Enroll</button>
+                <button class="share-btn">🔗</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<style>
+
+/* EXPLORE BUTTON */
+
+.explore-btn-box{
+    text-align:center;
+    margin:40px 0;
+    background: transparent;
+}
+
+.explore-btn{
+    background:#145dff;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.explore-btn:hover{
+    background:#003ecb;
+}
+
+/* MORE COURSES */
+
+.more-courses{
+    display:none;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+    margin-top:30px;
+    justify-content:center;
+
+    background: transparent;
+    padding: 0%;
+}
+
+/* SMALLER COURSE CARD */
+
+.course-card{
+    background:black;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid cyan;
+    box-shadow:0 0 10px rgba(0,255,255,0.4);
+    max-width:240px;
+    margin:auto;
+}
+
+.course-card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+.course-content{
+    padding:12px;
+    color:white;
+}
+
+.course-content h3{
+    color:#00e5ff;
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.rating{
+    color:gold;
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.course-content p{
+    font-size:14px;
+    margin:4px 0;
+}
+
+/* BUTTONS */
+
+.card-buttons{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:12px;
+}
+
+.enroll-btn{
+    background:#145dff;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.share-btn{
+    background:#444;
+    color:white;
+    border:none;
+    width:35px;
+    height:35px;
+    border-radius:8px;
+    font-size:16px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .more-courses{
+        grid-template-columns:1fr;
+    }
+
+    .course-card{
+        max-width:100%;
+    }
+
+    .course-card img{
+        height:170px;
+    }
+
+    .course-content h3{
+        font-size:20px;
+    }
+
+    .course-content p{
+        font-size:14px;
+    }
+
+}
+
+</style>
+
+<script>
+
+document.getElementById("exploreBtn").onclick=function(){
+
+    var courses=document.getElementById("moreCourses");
+
+    if(courses.style.display==="grid"){
+
+        courses.style.display="none";
+        this.innerHTML="Explore More →";
+
+    }else{
+
+        courses.style.display="grid";
+        this.innerHTML="Show Less ↑";
+    }
+
+};
+
+</script>
+<!-- TRAINING SERVICES SECTION -->
+
+<section class="training-services">
+
+    <h1 class="service-heading">
+        Our <span>Training Services</span>
+    </h1>
+
+    <p class="service-text">
+        From Basic to Advanced Training Programs
+    </p>
+
+    <div class="services-container">
+
+        <!-- SERVICE 1 -->
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="service-content">
+                <h3>Workshops</h3>
+
+                <p>
+                    Unlock IT Excellence with Interactive Workshops.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+        </div>
+
+        <!-- SERVICE 2 -->
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="service-content">
+                <h3>Weekend Training</h3>
+
+                <p>
+                    Upgrade your skills during weekends.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+        </div>
+
+        <!-- SERVICE 3 -->
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="service-content">
+                <h3>Corporate Training</h3>
+
+                <p>
+                    Professional training for company employees.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+        </div>
+
+        <!-- SERVICE 4 -->
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="service-content">
+                <h3>Online Training</h3>
+
+                <p>
+                    Learn from anywhere with online classes.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- EXPLORE SERVICES BUTTON -->
+
+   <div class="explore-service-box">
+    
+    <a href="services.html">
+        <button class="service-btn">
+            Explore Services →
+        </button>
+    </a>
+
+</div>
+
+</section>
+
+<!-- MORE SERVICES -->
+
+<section id="moreServices" class="more-services">
+
+    <!-- CARD 1 -->
+    <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="service-content">
+            <h3>Internships</h3>
+
+            <p>
+                Real-time internship programs with projects.
+            </p>
+
+            <a href="#">View More →</a>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="service-content">
+            <h3>Job Assistance</h3>
+
+            <p>
+                Placement support and interview preparation.
+            </p>
+
+            <a href="services.html">View More →</a>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="service-content">
+            <h3>Real-Time Projects</h3>
+
+            <p>
+                Practice with live industry projects.
+            </p>
+
+            <a href="#">View More →</a>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="service-content">
+            <h3>Certification</h3>
+
+            <p>
+                Get industry recognized certifications.
+            </p>
+
+            <a href="#">View More →</a>
+        </div>
+    </div>
+
+</section>
+
+<style>
+
+/* SECTION */
+
+.training-services{
+    padding:40px 5%;
+    background:white;
+}
+
+/* HEADING */
+
+.service-heading{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.service-heading span{
+    color:#00bfff;
+}
+
+.service-text{
+    text-align:center;
+    color:gray;
+    margin-bottom:40px;
+    font-size:18px;
+}
+
+/* CARDS */
+
+.services-container,
+.more-services{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* HIDE MORE SERVICES */
+
+.more-services{
+    display:none;
+    margin-top:30px;
+}
+
+/* CARD */
+
+.service-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+}
+
+.service-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.service-content{
+    padding:18px;
+}
+
+.service-content h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.service-content p{
+    color:#555;
+    line-height:1.5;
+    margin-bottom:12px;
+}
+
+.service-content a{
+    color:#007bff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* BUTTON */
+
+.explore-service-box{
+    text-align:center;
+    margin-top:40px;
+}
+
+.service-btn{
+    background:linear-gradient(to right,#7b2ff7,#00c6ff);
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.service-btn:hover{
+    opacity:0.9;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .services-container,
+    .more-services{
+        grid-template-columns:1fr;
+    }
+
+    .service-heading{
+        font-size:30px;
+    }
+
+}
+
+</style>
+
+<script>
+
+/* EXPLORE SERVICES BUTTON */
+
+document.getElementById("serviceBtn").onclick=function(){
+
+    let services=document.getElementById("moreServices");
+
+    if(services.style.display==="grid"){
+
+        services.style.display="none";
+        this.innerHTML="Explore Services →";
+
+    }else{
+
+        services.style.display="grid";
+        this.innerHTML="Show Less ↑";
+    }
+
+};
+
+</script>
+<!-- ================= OUR VALUES SECTION START ================= -->
+
+<section class="values-section">
+
+    <div class="values-container">
+
+        <!-- LEFT SIDE -->
+
+        <div class="values-left">
+
+            <div class="values-top">
+                <h5>Our Values</h5>
+
+                <h1>
+                    Empowering Futures: Coding Leaf's Legacy
+                    Of Hands-On Excellence
+                </h1>
+
+                <p>
+                    Coding Leaf provides real-world software training,
+                    hands-on projects, internship guidance and placement
+                    support to help students build successful IT careers.
+                </p>
+            </div>
+
+            <!-- STATS -->
+
+            <div class="stats-container">
+
+                <div class="stat-box">
+                    <h2>5+</h2>
+                    <p>Years Experience</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2>10K+</h2>
+                    <p>Students Trained</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2>95%</h2>
+                    <p>Placement Success</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+
+        <div class="values-right">
+
+            <div class="value-card">
+                <h2>We Believe in Empowering Tech Talent</h2>
+
+                <p>
+                    We help aspiring developers learn practical
+                    software skills required in today's IT industry.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <h2>We Believe in Practical Learning</h2>
+
+                <p>
+                    Our training focuses on live projects,
+                    real-time coding practice and industry-ready learning.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <h2>We Believe in Building Careers</h2>
+
+                <p>
+                    From training to placement support,
+                    we guide students towards successful careers.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= OUR VALUES SECTION END ================= -->
+
+
+
+<style>
+
+/* ================= VALUES SECTION ================= */
+
+.values-section{
+    width:100%;
+    padding:70px 8%;
+    background:linear-gradient(135deg,#071126,#0d1b3d,#071126);
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.values-container{
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+/* LEFT SIDE */
+
+.values-left{
+    flex:1;
+    min-width:320px;
+}
+
+.values-top h5{
+    color:#39ff14;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.values-top h1{
+    font-size:38px;
+    line-height:1.3;
+    margin-bottom:20px;
+    background:linear-gradient(to right,#ffffff,#4deeea,#ff7be5);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.values-top p{
+    color:#d1d5db;
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:40px;
+}
+
+/* STATS */
+
+.stats-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.stat-box{
+    width:150px;
+    height:150px;
+    background:white;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 4px 20px rgba(0,0,0,0.3);
+}
+
+.stat-box h2{
+    font-size:42px;
+    color:#00e5ff;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    color:#555;
+    text-align:center;
+    font-size:15px;
+    font-weight:600;
+    line-height:1.4;
+}
+
+/* RIGHT SIDE */
+
+.values-right{
+    flex:1;
+    min-width:320px;
+}
+
+.value-card{
+    margin-bottom:45px;
+}
+
+.value-card h2{
+    font-size:30px;
+    margin-bottom:12px;
+    background:linear-gradient(to right,#ffffff,#4deeea,#ff7be5);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.value-card p{
+    color:#d1d5db;
+    font-size:17px;
+    line-height:1.7;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .values-section{
+        padding:50px 5%;
+    }
+
+    .values-top h1{
+        font-size:28px;
+    }
+
+    .value-card h2{
+        font-size:24px;
+    }
+
+    .value-card p{
+        font-size:15px;
+    }
+
+    .stats-container{
+        justify-content:center;
+    }
+
+    .stat-box{
+        width:120px;
+        height:120px;
+    }
+
+    .stat-box h2{
+        font-size:32px;
+    }
+
+}
+
+</style>
+<!-- PLACEMENTS -->
+ 
+<section class="domains-section">
+
+<h1 class="domains-title">
+Browse by <span>Domains</span>
+</h1>
+
+<p class="domains-subtitle">
+Explore new and trending free online courses.
+</p>
+
+<div class="domain-container">
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png">
+<h3>Full Stack</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/4144/4144513.png">
+<h3>Cloud Computing</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2166/2166635.png">
+<h3>Operating System</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2881/2881142.png">
+<h3>Software Testing</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png">
+<h3>Mulesoft</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<h3>Soft Skills</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+<h3>NASSCOM</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png">
+<h3>Data Science</h3>
+</div>
+
+</div>
+
+<div class="btn-box">
+
+<a href="categories.html" class="explore-btn">
+EXPLORE CATEGORIES
+</a>
+
+</div>
+
+</section>
+<!-- ========================= -->
+
+<section class="corporate-section">
+  <div class="corporate-left">
+    <h1>
+      Corporate <span>Software Training</span>
+    </h1>
+
+    <p>
+      Elevate your team with Coding Leaf’s Corporate Training Programs.
+      Coding Leaf offers tailored corporate training programs to enhance
+      the skills and efficiency of your workforce.
+    </p>
+
+    <p>
+      Our specialized courses are designed to meet the demands of the
+      ever-evolving corporate landscape, ensuring your team stays ahead
+      in the competitive market.
+    </p>
+
+    <a href="corporate-training.html" class="view-btn">
+      View More →
+    </a>
+
+    <br><br>
+
+    <a href="contact.html" class="contact-btn">
+      CONTACT US
+    </a>
+  </div>
+
+  <div class="corporate-right">
+    <img
+      src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop"
+      alt="Corporate Training"
+    />
+  </div>
+</section>
+
+<style>
+.corporate-section{
+    width:100%;
+    min-height:600px;
+    background:#0f172a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 80px;
+    gap:50px;
+    box-sizing:border-box;
+}
+
+.corporate-left{
+    width:50%;
+}
+
+.corporate-left h1{
+    color:white;
+    font-size:48px;
+    margin-bottom:25px;
+    font-family:Arial;
+}
+
+.corporate-left h1 span{
+    color:#00cfff;
+}
+
+.corporate-left p{
+    color:#e2e8f0;
+    font-size:20px;
+    line-height:38px;
+    margin-bottom:20px;
+    font-family:Arial;
+}
+
+.view-btn{
+    color:#00aaff;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+    font-family:Arial;
+}
+
+.contact-btn{
+    display:inline-block;
+    padding:18px 45px;
+    border-radius:10px;
+    background:linear-gradient(to right,#7c3aed,#06b6d4);
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    font-family:Arial;
+}
+
+.corporate-right{
+    width:50%;
+}
+
+.corporate-right img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+    border-radius:10px;
+}
+</style>
+
+
+<!-- ================= COMPANY SECTION START ================= -->
+
+<section class="company-section">
+
+    <h2>Our Trainees are Working With Leading MNC's</h2>
+
+    <div class="company-slider">
+
+        <div class="company-track">
+
+            <!-- Company Logos -->
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Tata_Consultancy_Services_Logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/HCL_Technologies_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Deloitte.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Genpact_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Cognizant_logo_2022.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Capgemini_201x_logo.svg">
+            </div>
+
+            <!-- Duplicate -->
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Tata_Consultancy_Services_Logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/HCL_Technologies_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Deloitte.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Genpact_logo.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Cognizant_logo_2022.svg">
+            </div>
+
+            <div class="company-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Capgemini_201x_logo.svg">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= COMPANY SECTION END ================= -->
+
+
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.company-section{
+    width:100%;
+    background:#fff;
+    padding:50px 0;
+    overflow:hidden;
+}
+
+.company-section h2{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:35px;
+    color:#111827;
+}
+
+.company-slider{
+    width:100%;
+    overflow:hidden;
+    position:relative;
+}
+
+.company-track{
+    display:flex;
+    align-items:center;
+    width:max-content;
+    animation:scroll 35s linear infinite;
+}
+
+.company-box{
+    width:180px;
+    height:90px;
+    margin:0 18px;
+    background:#fff;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.company-box img{
+    width:130px;
+    height:55px;
+    object-fit:contain;
+}
+
+/* AUTO SLIDE */
+
+@keyframes scroll{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(-50%);
+    }
+
+}
+</style>
+<section class="placements-section">
+  <div class="placements-left">
+    <h1><span>2801+</span> Our <br>students <br>placed in the <br>recent Years</h1>
+
+    <div class="recommend">
+      <i class="fa fa-check-circle"></i>
+      <p>98% of students would recommend "Coding Leaf" to a friend</p>
+    </div>
+  </div>
+
+  <div class="placements-right">
+
+    <div class="review-card">
+      <p>
+        “ I had an opportunity to learn multicloud devops under the guidance
+        of veera sir and it was a great experience. ”
+      </p>
+
+      <div class="stars">★★★★★</div>
+
+      <h4>Shanmuk Reddy</h4>
+      <span>By Real-Time Expert</span>
+    </div>
+
+    <div class="review-card">
+      <p>
+        “ I completed a data science course at Coding Leaf Institute,
+        where Omkar Sir was my trainer. ”
+      </p>
+
+      <div class="stars">★★★★★</div>
+
+      <h4>V Sai Krishna Teja</h4>
+      <span>By Real-Time Expert</span>
+    </div>
+
+    <div class="review-card">
+      <p>
+        “ Best institute. I am glad that I decided to do my internship and
+        full stack course here. ”
+      </p>
+
+      <div class="stars">★★★★★</div>
+
+      <h4>Shakina Bano</h4>
+      <span>By Real-Time Expert</span>
+    </div>
+
+    <div class="review-card">
+      <p>
+        “ Good teaching staff especially Core Java, Oracle, HTML, CSS and JS faculty. ”
+      </p>
+
+      <div class="stars">★★★★★</div>
+
+      <h4>Abhinav</h4>
+      <span>By Real-Time Expert</span>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.placements-section{
+    width:100%;
+    padding:70px 6%;
+    background:#f9f9f9;
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    overflow:hidden;
+}
+
+.placements-left{
+    width:32%;
+}
+
+.placements-left h1{
+    font-size:58px;
+    line-height:1.1;
+    font-weight:700;
+    color:#333;
+    margin-bottom:35px;
+    font-family:sans-serif;
+}
+
+.placements-left h1 span{
+    color:#b84dff;
+}
+
+.recommend{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+}
+
+.recommend i{
+    color:#6c63ff;
+    font-size:20px;
+    margin-top:5px;
+}
+
+.recommend p{
+    font-size:16px;
+    line-height:28px;
+    color:#444;
+    max-width:240px;
+    font-family:sans-serif;
+}
+
+.placements-right{
+    width:68%;
+    column-count:2;
+    column-gap:25px;
+}
+
+.review-card{
+    background:#fff;
+    padding:28px;
+    border-radius:10px;
+    margin-bottom:25px;
+    break-inside:avoid;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.review-card p{
+    font-size:16px;
+    line-height:38px;
+    color:#333;
+    margin-bottom:18px;
+    font-family:sans-serif;
+}
+
+.stars{
+    color:#f4b400;
+    font-size:18px;
+    margin-bottom:14px;
+}
+
+.review-card h4{
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:#222;
+    font-family:sans-serif;
+}
+
+.review-card span{
+    font-size:14px;
+    color:#666;
+    font-family:sans-serif;
+}
+
+@media(max-width:992px){
+
+.placements-section{
+    flex-direction:column;
+}
+
+.placements-left,
+.placements-right{
+    width:100%;
+}
+
+.placements-right{
+    column-count:1;
+}
+
+.placements-left h1{
+    font-size:42px;
+}
+
+}
+</style>
+
+<!-- ================= PLACED STUDENTS SECTION START ================= -->
+
+<section class="placed-students-section">
+
+    <div class="student-heading">
+        <h2>Placed Students</h2>
+        <p>Explore new and trending free online courses.</p>
+    </div>
+
+    <div class="slider-wrapper">
+
+        <button class="slider-btn prev" onclick="prevSlide()">❮</button>
+
+        <div class="slider-container">
+
+            <!-- ================= SLIDE 1 ================= -->
+
+            <div class="students-slide active">
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Devika Sarkar</h3>
+                        <p>Java Developer</p>
+                        <span>Infosys</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Rahul Verma</h3>
+                        <p>Python Developer</p>
+                        <span>TCS</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Priya Sharma</h3>
+                        <p>Web Developer</p>
+                        <span>Wipro</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/55.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Sathish Kumar</h3>
+                        <p>React Developer</p>
+                        <span>Accenture</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/21.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Anjali Roy</h3>
+                        <p>QA Engineer</p>
+                        <span>IBM</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/76.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Arjun Rao</h3>
+                        <p>Cloud Engineer</p>
+                        <span>Capgemini</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/31.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Sneha Patel</h3>
+                        <p>Frontend Dev</p>
+                        <span>Cognizant</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/90.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Karan Mehta</h3>
+                        <p>Java Full Stack</p>
+                        <span>HCL</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/18.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Pooja Nair</h3>
+                        <p>Software Eng</p>
+                        <span>Deloitte</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/11.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Vikram Singh</h3>
+                        <p>Backend Developer</p>
+                        <span>Oracle</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ================= SLIDE 2 ================= -->
+
+            <div class="students-slide">
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/50.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Kavya Reddy</h3>
+                        <p>Java Developer</p>
+                        <span>Tech Mahindra</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Rohit Das</h3>
+                        <p>Python Developer</p>
+                        <span>Infosys</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/22.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Megha Roy</h3>
+                        <p>Web Developer</p>
+                        <span>TCS</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/25.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Aditya Sharma</h3>
+                        <p>Cloud Engineer</p>
+                        <span>IBM</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/28.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Riya Verma</h3>
+                        <p>QA Engineer</p>
+                        <span>Wipro</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/35.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Harsh Kumar</h3>
+                        <p>React Developer</p>
+                        <span>Amazon</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/41.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Simran Kaur</h3>
+                        <p>Software Eng</p>
+                        <span>Google</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/60.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Aman Gupta</h3>
+                        <p>Frontend Dev</p>
+                        <span>Capgemini</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top pink">
+                        <img src="https://randomuser.me/api/portraits/women/62.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Neha Das</h3>
+                        <p>Data Analyst</p>
+                        <span>Accenture</span>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-top gold">
+                        <img src="https://randomuser.me/api/portraits/men/70.jpg">
+                    </div>
+                    <div class="student-content">
+                        <h3>Akash Patel</h3>
+                        <p>Backend Dev</p>
+                        <span>Cognizant</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="slider-btn next" onclick="nextSlide()">❯</button>
+
+    </div>
+
+    <!-- TALK TO ADVISOR BUTTON -->
+
+    <div class="advisor-btn-box">
+        <a href="tel:+918179191999" class="advisor-btn">
+            ☎ TALK TO ADVISOR &nbsp; +91 8179191999
+        </a>
+    </div>
+
+</section>
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+.placed-students-section{
+    width:100%;
+    padding:60px 30px;
+    background:#f8f8f8;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+}
+
+.student-heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.student-heading h2{
+    font-size:40px;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.student-heading p{
+    color:#666;
+    font-size:16px;
+}
+
+.slider-wrapper{
+    position:relative;
+}
+
+.slider-container{
+    overflow:hidden;
+}
+
+.students-slide{
+    display:none;
+    grid-template-columns:repeat(5,1fr);
+    gap:25px;
+}
+
+.students-slide.active{
+    display:grid;
+}
+
+.student-card{
+    background:#fff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.student-card:hover{
+    transform:translateY(-6px);
+}
+
+.student-top{
+    height:160px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.student-top.pink{
+    background:linear-gradient(135deg,#d61b72,#ffb347);
+}
+
+.student-top.gold{
+    background:linear-gradient(135deg,#d9a300,#ff7b54);
+}
+
+.student-top img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #fff;
+}
+
+.student-content{
+    padding:18px;
+}
+
+.student-content h3{
+    font-size:18px;
+    color:#222;
+    margin-bottom:6px;
+}
+
+.student-content p{
+    font-size:15px;
+    color:#666;
+    margin-bottom:5px;
+}
+
+.student-content span{
+    font-size:14px;
+    color:#111;
+    font-weight:600;
+}
+
+.slider-btn{
+    position:absolute;
+    top:45%;
+    transform:translateY(-50%);
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#333;
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+    z-index:10;
+}
+
+.prev{
+    left:-20px;
+}
+
+.next{
+    right:-20px;
+}
+
+.advisor-btn-box{
+    text-align:center;
+    margin-top:45px;
+}
+
+.advisor-btn{
+    display:inline-block;
+    padding:16px 38px;
+    background:linear-gradient(90deg,#7b2ff7,#00c6ff);
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.advisor-btn:hover{
+    transform:scale(1.05);
+}
+
+@media(max-width:1200px){
+
+    .students-slide{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .students-slide{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .student-heading h2{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:500px){
+
+    .students-slide{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+let slides = document.querySelectorAll(".students-slide");
+let current = 0;
+
+function showSlide(index){
+
+    slides.forEach(slide=>{
+        slide.classList.remove("active");
+    });
+
+    slides[index].classList.add("active");
+}
+
+function nextSlide(){
+
+    current++;
+
+    if(current >= slides.length){
+        current = 0;
+    }
+
+    showSlide(current);
+}
+
+function prevSlide(){
+
+    current--;
+
+    if(current < 0){
+        current = slides.length - 1;
+    }
+
+    showSlide(current);
+}
+
+</script>
+
+<!-- ================= PLACED STUDENTS SECTION END ================= -->
+ 
+
+
+</style>
+<!-- BLOG SECTION START -->
+<section class="blog-section">
+
+  <!-- TITLE -->
+  <div class="section-title">
+    <h2>Our <span>Blogs</span></h2>
+    <p>Explore new and trending free online courses.</p>
+  </div>
+
+  <!-- BLOGS -->
+  <div class="blog-grid" id="blogContainer">
+
+    <!-- BLOG 1 -->
+    <div class="blog-card">
+
+      <div class="blog-image bg1">
+        Linux Administration
+      </div>
+
+      <div class="blog-content">
+
+        <h3>
+          Linux Administration Projects Freshers 2026 Guide...
+        </h3>
+
+        <a href="linux-administration.html" class="read-more">
+          Read more →
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- BLOG 2 -->
+    <div class="blog-card">
+
+      <div class="blog-image bg2">
+        How ASP.NET Core
+      </div>
+
+      <div class="blog-content">
+
+        <h3>
+          How ASP.NET Core Works with Microservices
+        </h3>
+
+        <a href="blog2.html" class="read-more">
+          Read more →
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- BLOG 3 -->
+    <div class="blog-card">
+
+      <div class="blog-image bg3">
+        Why Linux Important
+      </div>
+
+      <div class="blog-content">
+
+        <h3>
+          Why Linux Important DevOps & Automation Careers 20...
+        </h3>
+
+        <a href="blog3.html" class="read-more">
+          Read more →
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- BLOG 4 -->
+    <div class="blog-card">
+
+      <div class="blog-image bg4">
+        Most IT Companies
+      </div>
+
+      <div class="blog-content">
+
+        <h3>
+          Most IT Companies Run on Linux Skills Needed 2026...
+        </h3>
+
+        <a href="blog4.html" class="read-more">
+          Read more →
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- BLOG 5 -->
+    <div class="blog-card">
+
+      <div class="blog-image bg5">
+        Build Real Linux
+      </div>
+
+      <div class="blog-content">
+
+        <h3>
+          Build Real Linux Administration Skills Beyond Theo...
+        </h3>
+
+        <a href="blog5.html" class="read-more">
+          Read more →
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- BLOG 6 -->
+    <div class="blog-card">
+
+      <div class="blog-image bg6">
+        Real-Time Linux
+      </div>
+
+      <div class="blog-content">
+
+        <h3>
+          Real Time Linux Workflows Used in IT Companies...
+        </h3>
+
+        <a href="blog6.html" class="read-more">
+          Read more →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION -->
+  <div class="blog-navigation">
+
+    <span class="nav-btn" onclick="previousBlogs()">
+      ❮
+    </span>
+
+    <a href="more-blogs.html" class="view-btn">
+      VIEW MORE BLOGS
+    </a>
+
+    <span class="nav-btn" onclick="nextBlogs()">
+      ❯
+    </span>
+
+  </div>
+
+</section>
+<!-- BLOG SECTION END -->
+
+
+
+<style>
+
+/* SECTION */
+
+.blog-section{
+  width:100%;
+  padding:60px 4%;
+  background:#fff;
+  font-family:Arial, sans-serif;
+}
+
+/* TITLE */
+
+.section-title{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.section-title h2{
+  font-size:34px;
+  font-weight:700;
+  color:#111;
+  margin-bottom:8px;
+}
+
+.section-title h2 span{
+  color:#00a2d9;
+}
+
+.section-title p{
+  font-size:14px;
+  color:#555;
+}
+
+/* GRID */
+
+.blog-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+
+/* CARD */
+
+.blog-card{
+  background:#fff;
+  border:1px solid #e2e2e2;
+  border-radius:14px;
+  padding:16px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  min-height:135px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.06);
+}
+
+/* IMAGE */
+
+.blog-image{
+  width:160px;
+  height:90px;
+  border-radius:14px;
+  flex-shrink:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:#fff;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.4;
+  padding:10px;
+}
+
+/* COLORS */
+
+.bg1{
+  background:linear-gradient(135deg,#5a004f,#d4145a);
+}
+
+.bg2{
+  background:linear-gradient(135deg,#b45309,#ea580c);
+}
+
+.bg3{
+  background:linear-gradient(135deg,#ff416c,#7c3aed);
+}
+
+.bg4{
+  background:linear-gradient(135deg,#1e3a8a,#9333ea);
+}
+
+.bg5{
+  background:linear-gradient(135deg,#0891b2,#38b000);
+}
+
+.bg6{
+  background:linear-gradient(135deg,#374151,#111827);
+}
+
+/* CONTENT */
+
+.blog-content{
+  flex:1;
+}
+
+.blog-content h3{
+  font-size:18px;
+  line-height:1.4;
+  color:#111;
+  font-weight:500;
+  margin-bottom:16px;
+}
+
+/* READ MORE */
+
+.read-more{
+  text-decoration:none;
+  color:#0d8bf2;
+  font-size:14px;
+  font-weight:500;
+}
+
+/* NAVIGATION */
+
+.blog-navigation{
+  width:100%;
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:25px;
+}
+
+/* PREVIOUS & NEXT */
+
+.nav-btn{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  background:#f1f1f1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.nav-btn:hover{
+  background:#dcdcdc;
+}
+
+/* VIEW BUTTON */
+
+.view-btn{
+  padding:14px 38px;
+  border-radius:8px;
+  background:linear-gradient(90deg,#4c1d95,#0284c7);
+  color:#fff;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:0.5px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+  .blog-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .blog-grid{
+    grid-template-columns:1fr;
+  }
+
+  .blog-card{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .blog-image{
+    width:100%;
+  }
+
+}
+
+</style>
+
+
+
+<script>
+
+/* FIRST BLOG PAGE */
+
+const firstBlogs = `
+
+  <div class="blog-card">
+
+    <div class="blog-image bg1">
+      Linux Administration
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Linux Administration Projects Freshers 2026 Guide...
+      </h3>
+
+      <a href="blog1.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg2">
+      How ASP.NET Core
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        How ASP.NET Core Works with Microservices
+      </h3>
+
+      <a href="blog2.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg3">
+      Why Linux Important
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Why Linux Important DevOps & Automation Careers 20...
+      </h3>
+
+      <a href="blog3.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg4">
+      Most IT Companies
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Most IT Companies Run on Linux Skills Needed 2026...
+      </h3>
+
+      <a href="blog4.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg5">
+      Build Real Linux
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Build Real Linux Administration Skills Beyond Theo...
+      </h3>
+
+      <a href="blog5.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg6">
+      Real-Time Linux
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Real Time Linux Workflows Used in IT Companies...
+      </h3>
+
+      <a href="blog6.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+`;
+
+
+/* SECOND BLOG PAGE */
+
+const secondBlogs = `
+
+  <div class="blog-card">
+
+    <div class="blog-image bg2">
+      Linux Skills Future
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Linux Skills Future Cloud Engineers should learn...
+      </h3>
+
+      <a href="blog7.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg3">
+      Smart Learners
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Smart Learners Build IT Careers With Linux Skills...
+      </h3>
+
+      <a href="blog8.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg5">
+      Linux Knowledge
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        How Linux Knowledge Boosts IT Career Opportunities...
+      </h3>
+
+      <a href="blog9.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg1">
+      Linux Practical
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Linux Practical Skills Companies Expect From Fresh...
+      </h3>
+
+      <a href="blog10.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg4">
+      Hidden Skills
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Hidden Skill Behind DevOps AWS & Cyber Security...
+      </h3>
+
+      <a href="blog11.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="blog-card">
+
+    <div class="blog-image bg6">
+      Linux For Beginners
+    </div>
+
+    <div class="blog-content">
+
+      <h3>
+        Linux For Beginners Start Your IT Career Journey...
+      </h3>
+
+      <a href="blog12.html" class="read-more">
+        Read more →
+      </a>
+
+    </div>
+
+  </div>
+
+`;
+
+let currentPage = 1;
+
+/* NEXT */
+
+function nextBlogs(){
+
+  if(currentPage === 1){
+
+    document.getElementById("blogContainer").innerHTML = secondBlogs;
+    currentPage = 2;
+
+  }
+
+}
+
+/* PREVIOUS */
+
+function previousBlogs(){
+
+  if(currentPage === 2){
+
+    document.getElementById("blogContainer").innerHTML = firstBlogs;
+    currentPage = 1;
+
+  }
+
+}
+
+</script>
+
+<!-- LEARN SOFTWARE COURSES SECTION START -->
+
+<section class="learn-section">
+
+  <div class="container">
+
+    <!-- TITLE -->
+
+    <div class="learn-title">
+
+      <h2>
+        Learn Software Courses from the Expert Trainers
+      </h2>
+
+      <p>
+        Explore new and trending free online courses.
+      </p>
+
+    </div>
+
+    <!-- GRID -->
+
+    <div class="learn-grid">
+
+      <!-- ONLINE CLASSES -->
+
+      <div class="learn-card online-card">
+
+        <div class="side-text">
+          Online Classes
+        </div>
+
+        <img 
+        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+        alt="Online Classes">
+
+      </div>
+
+      <!-- MOBILE LEARNING -->
+
+      <div class="learn-card small-card">
+
+        <img 
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+        alt="Mobile Learning">
+
+      </div>
+
+      <!-- SMART LEARNING -->
+
+      <div class="smart-learning">
+
+        <div class="smart-overlay">
+
+          <h3>
+            Smart Learning <br>
+            in the Digital <br>
+            Era
+          </h3>
+
+        </div>
+
+      </div>
+
+      <!-- OFFLINE CLASSES -->
+
+      <div class="learn-card offline-card">
+
+        <div class="side-text">
+          Offline Classes
+        </div>
+
+        <img 
+        src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop"
+        alt="Offline Classes">
+
+      </div>
+
+      <!-- TRAINING -->
+
+      <div class="learn-card training-card">
+
+        <img 
+        src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop"
+        alt="Training">
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LEARN SOFTWARE COURSES SECTION END -->
+
+<style>
+
+/* SECTION */
+
+.learn-section{
+  width:100%;
+  padding:70px 4%;
+  background:#fff;
+  font-family:Arial, sans-serif;
+}
+
+/* TITLE */
+
+.learn-title{
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.learn-title h2{
+  font-size:48px;
+  font-weight:700;
+  color:#111;
+  margin-bottom:12px;
+}
+
+.learn-title p{
+  font-size:18px;
+  color:#555;
+}
+
+/* GRID */
+
+.learn-grid{
+  display:grid;
+  grid-template-columns:1.1fr 1.1fr 1fr;
+  grid-template-rows:250px 250px;
+  gap:18px;
+}
+
+/* COMMON CARD */
+
+.learn-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:16px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.10);
+}
+
+.learn-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* ONLINE CARD */
+
+.online-card{
+  grid-column:1;
+  grid-row:1;
+}
+
+/* OFFLINE CARD */
+
+.offline-card{
+  grid-column:1;
+  grid-row:2;
+}
+
+/* SMALL TOP CARD */
+
+.small-card{
+  grid-column:2;
+  grid-row:1;
+}
+
+/* TRAINING CARD */
+
+.training-card{
+  grid-column:2;
+  grid-row:2;
+}
+
+/* SMART LEARNING */
+
+.smart-learning{
+  grid-column:3;
+  grid-row:1 / span 2;
+  border-radius:16px;
+  overflow:hidden;
+  position:relative;
+  background:
+  linear-gradient(
+  180deg,
+  #020617,
+  #0f172a,
+  #111827
+  );
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 6px 20px rgba(0,0,0,0.12);
+}
+
+/* OVERLAY */
+
+.smart-overlay{
+  text-align:center;
+  padding:30px;
+}
+
+.smart-overlay h3{
+  font-size:52px;
+  font-weight:700;
+  line-height:1.3;
+  background:linear-gradient(
+  90deg,
+  #00bfff,
+  #7c3aed,
+  #ff00aa
+  );
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* SIDE TEXT */
+
+.side-text{
+  position:absolute;
+  left:0;
+  top:0;
+  width:55px;
+  height:100%;
+  background:rgba(255,255,255,0.82);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  writing-mode:vertical-rl;
+  text-orientation:mixed;
+  font-size:15px;
+  font-weight:700;
+  color:#111;
+  z-index:2;
+}
+
+/* HOVER */
+
+.learn-card img,
+.smart-learning{
+  transition:0.4s;
+}
+
+.learn-card:hover img{
+  transform:scale(1.06);
+}
+
+.smart-learning:hover{
+  transform:translateY(-5px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+  .learn-title h2{
+    font-size:40px;
+  }
+
+  .smart-overlay h3{
+    font-size:42px;
+  }
+
+}
+
+@media(max-width:992px){
+
+  .learn-grid{
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:auto;
+  }
+
+  .smart-learning{
+    grid-column:1 / span 2;
+    grid-row:auto;
+    height:300px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .learn-grid{
+    grid-template-columns:1fr;
+  }
+
+  .online-card,
+  .offline-card,
+  .small-card,
+  .training-card,
+  .smart-learning{
+    grid-column:auto;
+    grid-row:auto;
+    height:250px;
+  }
+
+  .smart-overlay h3{
+    font-size:34px;
+  }
+
+  .learn-title h2{
+    font-size:30px;
+  }
+
+  .learn-title p{
+    font-size:15px;
+  }
+
+}
+
+</style>
+<!-- CONTACT & ENROLL SECTION START -->
+
+<section class="codingleaf-contact-section">
+
+  <div class="contact-top-container">
+
+    <!-- LEFT CONTACT DETAILS -->
+
+    <div class="contact-left">
+
+      <h1>
+        We <span>love</span> to help you
+      </h1>
+
+      <p>
+        Explore trending coding courses and learn from expert trainers at Coding Leaf.
+      </p>
+
+      <div class="contact-info-row">
+        <h3>Phone:</h3>
+        <span>+91 98765 43210 / 011-44556677</span>
+      </div>
+
+      <div class="contact-info-row">
+        <h3>Email:</h3>
+        <span>support@codingleaf.com</span>
+      </div>
+
+      <div class="contact-info-row">
+        <h3>Location:</h3>
+        <span>3rd Floor, Green Tech Tower, Sector 18, Noida, India</span>
+      </div>
+
+    </div>
+
+    <!-- RIGHT MAP -->
+
+    <div class="contact-map-box">
+
+      <iframe
+        src="https://www.google.com/maps?q=Connaught+Place+Delhi&output=embed"
+        loading="lazy">
+      </iframe>
+
+    </div>
+
+  </div>
+
+
+  <!-- BOTTOM CONTAINER -->
+
+  <div class="contact-bottom-container">
+
+    <!-- LEFT IMAGE UI -->
+
+    <div class="students-ui-section">
+
+      <div class="floating-heart heart1">❤</div>
+      <div class="floating-heart heart2">❤</div>
+      <div class="floating-heart heart3">❤</div>
+
+      <div class="yellow-circle"></div>
+
+      <!-- TOP SMALL IMAGES -->
+
+      <div class="students-top-card">
+
+        <h2>
+          WE <span>LOVE</span> CODING LEAF
+        </h2>
+
+        <div class="top-student-images">
+
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop">
+
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop">
+
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop">
+
+          <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?q=80&w=400&auto=format&fit=crop">
+
+        </div>
+
+      </div>
+
+      <!-- BIG LEFT IMAGE -->
+
+      <div class="student-big-left">
+
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=600&auto=format&fit=crop">
+
+      </div>
+
+      <!-- BIG RIGHT IMAGE -->
+
+      <div class="student-big-right">
+
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=600&auto=format&fit=crop">
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT FORM -->
+
+    <div class="career-form-section">
+
+      <h1>
+        Enroll for <span>Bright Career</span>
+      </h1>
+
+      <form>
+
+        <div class="career-form-grid">
+
+          <input type="text" placeholder="Full Name">
+
+          <input type="email" placeholder="Email address">
+
+          <input type="number" placeholder="Mobile Number">
+
+          <input type="text" placeholder="College / Company">
+
+          <select>
+            <option>Select Course</option>
+            <option>Full Stack Development</option>
+            <option>Python Programming</option>
+            <option>Java Development</option>
+            <option>UI UX Design</option>
+            <option>Data Science</option>
+          </select>
+
+          <select>
+            <option>Mode of Training</option>
+            <option>Online Training</option>
+            <option>Offline Training</option>
+            <option>Weekend Batch</option>
+          </select>
+
+        </div>
+
+        <textarea placeholder="Describe message here"></textarea>
+
+        <button type="submit">
+          Submit
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT & ENROLL SECTION END -->
+
+<style>
+
+.codingleaf-contact-section{
+  width:100%;
+  padding:90px 7%;
+  background:#fff;
+  position:relative;
+  overflow:hidden;
+  font-family:'Poppins',sans-serif;
+}
+
+/* TOP CONTAINER */
+
+.contact-top-container{
+  display:flex;
+  justify-content:space-between;
+  gap:60px;
+  flex-wrap:wrap;
+  margin-bottom:90px;
+}
+
+.contact-left{
+  flex:1;
+  min-width:320px;
+}
+
+.contact-left h1{
+  font-size:42px; /* smaller */
+  color:#111;
+  margin-bottom:10px;
+  line-height:1.2;
+}
+
+.contact-left h1 span{
+  color:#2962ff;
+}
+
+.contact-left p{
+  color:#666;
+  font-size:15px; /* smaller */
+  margin-bottom:35px;
+}
+
+.contact-info-row{
+  display:flex;
+  gap:25px;
+  border-bottom:1px solid #e5e5e5;
+  padding:18px 0;
+}
+
+.contact-info-row h3{
+  min-width:100px;
+  color:#111;
+  font-size:17px; /* smaller */
+}
+
+.contact-info-row span{
+  color:#555;
+  font-size:15px; /* smaller */
+}
+
+/* MAP */
+
+.contact-map-box{
+  flex:1;
+  min-width:320px;
+}
+
+.contact-map-box iframe{
+  width:100%;
+  height:400px;
+  border:none;
+  border-radius:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* BOTTOM CONTAINER */
+
+.contact-bottom-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:70px;
+  flex-wrap:wrap;
+}
+
+/* STUDENT UI */
+
+.students-ui-section{
+  flex:1;
+  min-width:350px;
+  height:620px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.yellow-circle{
+  width:520px;
+  height:520px;
+  border-radius:50%;
+  background:#f6db48;
+  position:absolute;
+}
+
+/* TOP CARD */
+
+.students-top-card{
+  position:absolute;
+  top:40px;
+  width:470px;
+  background:#fff;
+  padding:18px;
+  border-radius:12px;
+  z-index:5;
+  box-shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+.students-top-card h2{
+  text-align:center;
+  margin-bottom:15px;
+  font-size:24px; /* smaller */
+  color:#111;
+}
+
+.students-top-card h2 span{
+  color:#ff5a7d;
+}
+
+.top-student-images{
+  display:flex;
+  gap:12px;
+}
+
+.top-student-images img{
+  width:100px;
+  height:110px;
+  object-fit:cover;
+  border-radius:6px;
+  transition:0.4s;
+}
+
+.top-student-images img:hover{
+  transform:translateY(-8px);
+}
+
+/* LEFT BIG IMAGE */
+
+.student-big-left{
+  position:absolute;
+  left:40px;
+  bottom:30px;
+  z-index:5;
+}
+
+.student-big-left img{
+  width:220px;
+  height:320px;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* RIGHT BIG IMAGE */
+
+.student-big-right{
+  position:absolute;
+  right:40px;
+  bottom:10px;
+  z-index:5;
+}
+
+.student-big-right img{
+  width:260px;
+  height:340px;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* FLOAT HEART */
+
+.floating-heart{
+  position:absolute;
+  color:#ff5c8a;
+  font-size:24px; /* smaller */
+  animation:float 4s infinite ease-in-out;
+  z-index:10;
+}
+
+.heart1{
+  top:20px;
+  left:60px;
+}
+
+.heart2{
+  top:40px;
+  right:80px;
+  animation-delay:1s;
+}
+
+.heart3{
+  bottom:80px;
+  left:20px;
+  animation-delay:2s;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0);
+  }
+  50%{
+    transform:translateY(-15px);
+  }
+  100%{
+    transform:translateY(0);
+  }
+}
+
+/* FORM SECTION */
+
+.career-form-section{
+  flex:1;
+  min-width:350px;
+}
+
+.career-form-section h1{
+  font-size:42px; /* smaller */
+  color:#111;
+  margin-bottom:35px;
+  line-height:1.2;
+}
+
+.career-form-section h1 span{
+  color:#ff6b35;
+}
+
+.career-form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+}
+
+.career-form-grid input,
+.career-form-grid select,
+.career-form-section textarea{
+  width:100%;
+  padding:18px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  font-size:14px; /* smaller */
+  outline:none;
+  transition:0.3s;
+}
+
+.career-form-grid input:focus,
+.career-form-grid select:focus,
+.career-form-section textarea:focus{
+  border-color:#2962ff;
+  box-shadow:0 0 10px rgba(41,98,255,0.15);
+}
+
+.career-form-section textarea{
+  height:160px;
+  resize:none;
+  margin-top:22px;
+}
+
+.career-form-section button{
+  width:100%;
+  margin-top:22px;
+  padding:16px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(to right,#2962ff,#00bfff);
+  color:#fff;
+  font-size:17px; /* smaller */
+  font-weight:600;
+  cursor:pointer;
+  transition:0.4s;
+  box-shadow:0 10px 25px rgba(41,98,255,0.25);
+}
+
+.career-form-section button:hover{
+  transform:translateY(-5px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .career-form-grid{
+    grid-template-columns:1fr;
+  }
+
+  .contact-left h1,
+  .career-form-section h1{
+    font-size:34px;
+  }
+
+  .yellow-circle{
+    width:420px;
+    height:420px;
+  }
+
+  .students-top-card{
+    width:380px;
+  }
+
+  .top-student-images img{
+    width:78px;
+    height:90px;
+  }
+
+  .student-big-left img{
+    width:180px;
+    height:250px;
+  }
+
+  .student-big-right img{
+    width:210px;
+    height:280px;
+  }
+}
+
+@media(max-width:600px){
+
+  .contact-left h1,
+  .career-form-section h1{
+    font-size:28px;
+  }
+
+  .contact-info-row{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .yellow-circle{
+    width:320px;
+    height:320px;
+  }
+
+  .students-top-card{
+    width:300px;
+  }
+
+  .top-student-images{
+    gap:6px;
+  }
+
+  .top-student-images img{
+    width:58px;
+    height:70px;
+  }
+
+  .student-big-left{
+    left:20px;
+  }
+
+  .student-big-right{
+    right:20px;
+  }
+
+  .student-big-left img{
+    width:130px;
+    height:190px;
+  }
+
+  .student-big-right img{
+    width:150px;
+    height:210px;
+  }
+}
+
+</style>
+<!-- ========================= CODING LEAF FOOTER SECTION START ========================= -->
+
+<footer class="codingleaf-footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT SECTION -->
+        <div class="footer-about">
+
+            <div class="footer-logo">
+                <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Coding Leaf Logo">
+                <h2>Coding Leaf</h2>
+            </div>
+
+            <p>
+                Coding Leaf is a leading software training institute helping students build successful IT careers with industry-focused courses, expert trainers, real-time projects, internships, and placement assistance programs.
+            </p>
+
+            <div class="footer-social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+
+            <div class="footer-app-buttons">
+                <a href="#">
+                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="">
+                </a>
+
+                <a href="#">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="">
+                </a>
+            </div>
+
+        </div>
+
+        <!-- COMPANY -->
+        <div class="footer-links">
+            <h3>Company</h3>
+
+            <a href="#">About Us</a>
+            <a href="#">Trainers Profile</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Careers</a>
+            <a href="#">Testimonials</a>
+            <a href="#">News & Events</a>
+            <a href="#">Site Map</a>
+            <a href="#">Placement Registration</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <!-- QUICK ACCESS -->
+        <div class="footer-links">
+            <h3>Quick Access</h3>
+
+            <a href="#">Become an Instructor</a>
+            <a href="#">Hire From Coding Leaf</a>
+            <a href="#">New Batches</a>
+            <a href="#">Jobs</a>
+            <a href="#">Interview Questions</a>
+            <a href="#">Blogs</a>
+            <a href="#">Internships</a>
+            <a href="#">Webinars</a>
+            <a href="#">Online Training</a>
+            <a href="#">Offline Training</a>
+            <a href="#">Weekend Training</a>
+            <a href="#">Corporate Training</a>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+            <h3>Reach Us</h3>
+
+            <p><strong>Phone:</strong> <a href="#">+91 9876543210</a></p>
+
+            <p><strong>Email:</strong> <a href="#">info@codingleaf.com</a></p>
+
+            <p><strong>Call:</strong> <a href="#">+91 9876543210</a></p>
+
+            <p><strong>International:</strong> <a href="#">+1 404-232-9879</a></p>
+
+            <p>
+                <strong>Noida Office:</strong>
+                3rd Floor, Tower B, Sector 62,
+                Noida, Uttar Pradesh 201309.
+            </p>
+
+            <p>
+                <strong>Delhi Branch:</strong>
+                Connaught Place, New Delhi,
+                Delhi 110001.
+            </p>
+
+            <p>
+                <strong>Official Address:</strong>
+                Coding Leaf Technologies Pvt Ltd,
+                Sector 62, Noida, Uttar Pradesh 201309.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- COURSES -->
+    <div class="footer-course-section">
+
+        <h4>Full Stack Courses</h4>
+
+        <div class="course-tags">
+            <span>Full Stack Software Testing</span>
+            <span>Full Stack Python</span>
+            <span>UI Full Stack Web Development With React</span>
+            <span>Full Stack Data Science & AI</span>
+            <span>Full Stack .NET Core</span>
+            <span>Full Stack Java</span>
+        </div>
+
+        <h4>Job Placement Assistance Programs</h4>
+
+        <div class="course-tags">
+            <span>Full Stack .Net Placement Assistance Program</span>
+            <span>Full Stack Java Placement Assistance Program</span>
+        </div>
+
+        <h4>Trending</h4>
+
+        <div class="course-tags">
+            <span>Playwright With TypeScript</span>
+            <span>DSA With AI Engineer Program</span>
+            <span>Microsoft Fabric Data Engineer</span>
+            <span>Cyber Security & Ethical Hacking</span>
+            <span>DevOps With AWS</span>
+            <span>Python Programming</span>
+            <span>React JS</span>
+            <span>Angular</span>
+            <span>HTML CSS JavaScript</span>
+            <span>Node JS</span>
+            <span>Power BI</span>
+            <span>Java Real-Time Projects</span>
+            <span>Spring Boot & Microservices</span>
+            <span>Data Structures & Algorithms</span>
+            <span>Chat GPT</span>
+            <span>Docker & Kubernetes</span>
+            <span>Digital Marketing</span>
+            <span>SQL Server</span>
+            <span>Machine Learning</span>
+            <span>Cloud Computing</span>
+            <span>Advanced Java</span>
+            <span>Core Java</span>
+            <span>C Language</span>
+            <span>Android</span>
+            <span>iOS Development</span>
+            <span>Mongo DB</span>
+            <span>DevOps</span>
+            <span>Tableau</span>
+            <span>AWS</span>
+            <span>Azure DevOps</span>
+            <span>Salesforce CRM</span>
+            <span>Manual Testing</span>
+            <span>Unix/Linux</span>
+            <span>SEO Online Training</span>
+        </div>
+
+        <h4>Certification Courses</h4>
+
+        <div class="course-tags">
+            <span>Terraform Associate Certification Training</span>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2026. Coding Leaf Technologies</p>
+    </div>
+
+</footer>
+
+<!-- ONLY AGENT BUTTON -->
+
+<div class="floating-agent">
+
+    <a href="#" class="agent-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="">
+    </a>
+
+</div>
+
+<!-- FONT AWESOME -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+.codingleaf-footer{
+    background: linear-gradient(135deg,#08133d,#111b5e,#0a2c57);
+    color:white;
+    padding-top:60px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.footer-container{
+    width:95%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1.3fr 1fr 1fr 1.2fr;
+    gap:50px;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.footer-logo img{
+    width:65px;
+}
+
+.footer-logo h2{
+    font-size:48px;
+    color:#16a34a;
+    font-weight:700;
+}
+
+.footer-about p{
+    color:#d6d6d6;
+    font-size:17px;
+    line-height:30px;
+    margin-bottom:25px;
+}
+
+.footer-social-icons{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.footer-social-icons a{
+    width:45px;
+    height:45px;
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-decoration:none;
+    transition:0.4s;
+    font-size:18px;
+}
+
+.footer-social-icons a:hover{
+    background:#ff5722;
+    border-color:#ff5722;
+    transform:translateY(-4px);
+}
+
+.footer-app-buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.footer-app-buttons img{
+    width:150px;
+    background:white;
+    border-radius:8px;
+    padding:3px;
+}
+
+.footer-links h3,
+.footer-contact h3{
+    margin-bottom:25px;
+    font-size:26px;
+}
+
+.footer-links a{
+    display:block;
+    color:#e3e3e3;
+    text-decoration:none;
+    margin-bottom:14px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#ff5722;
+    padding-left:5px;
+}
+
+.footer-contact p{
+    font-size:16px;
+    line-height:30px;
+    color:#e3e3e3;
+    margin-bottom:15px;
+}
+
+.footer-contact a{
+    color:#8fd3ff;
+    text-decoration:none;
+}
+
+.footer-course-section{
+    width:95%;
+    margin:50px auto 0;
+    border-top:1px solid rgba(255,255,255,0.2);
+    padding-top:35px;
+}
+
+.footer-course-section h4{
+    margin-bottom:18px;
+    font-size:23px;
+}
+
+.course-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:35px;
+}
+
+.course-tags span{
+    background:rgba(255,255,255,0.12);
+    padding:10px 18px;
+    border-radius:5px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.course-tags span:hover{
+    background:#ff5722;
+    cursor:pointer;
+}
+
+.footer-bottom{
+    background:rgba(0,0,0,0.35);
+    text-align:center;
+    padding:25px;
+    margin-top:20px;
+}
+
+.footer-bottom p{
+    margin:0;
+    font-size:18px;
+}
+
+.floating-agent{
+    position:fixed;
+    right:20px;
+    bottom:30px;
+    z-index:999;
+}
+
+.agent-btn{
+    width:60px;
+    height:60px;
+    background:#3b82f6;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.agent-btn img{
+    width:38px;
+}
+
+@media(max-width:1100px){
+
+.footer-container{
+    grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.footer-container{
+    grid-template-columns:1fr;
+}
+
+.footer-logo h2{
+    font-size:36px;
+}
+
+.footer-links h3,
+.footer-contact h3{
+    font-size:24px;
+}
+
+.course-tags span{
+    font-size:13px;
+    padding:8px 12px;
+}
+
+.footer-bottom p{
+    font-size:15px;
+}
+
+}
+
+</style>
+
+<!-- ========================= CODING LEAF FOOTER SECTION END ========================= -->
+<!-- ================= FLOATING CONTACT WIDGET START ================= -->
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* FLOAT BUTTONS */
+.cl-floating-buttons{
+    position:fixed;
+    right:25px;
+    bottom:30px;
+    z-index:9999;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.cl-btn{
+    width:68px;
+    height:68px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    font-size:28px;
+    color:#fff;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+    transition:0.3s;
+}
+
+.cl-btn:hover{
+    transform:scale(1.08);
+}
+
+.cl-advisor{
+    background:#1f8bff;
+}
+
+.cl-whatsapp{
+    background:#16d64d;
+}
+
+.cl-chat{
+    background:#f04b1f;
+}
+
+/* MAIN POPUP */
+.cl-popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+    padding:20px;
+}
+
+.cl-popup{
+    width:430px;
+    background:#fff;
+    border-radius:28px;
+    overflow:hidden;
+    position:relative;
+    animation:popupShow 0.3s ease;
+}
+
+@keyframes popupShow{
+    from{
+        transform:translateY(30px) scale(0.9);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0) scale(1);
+        opacity:1;
+    }
+}
+
+/* TOP */
+.cl-popup-top{
+    background:linear-gradient(135deg,#ff5b2e,#f03d17);
+    height:190px;
+    position:relative;
+}
+
+/* CLOSE */
+.cl-close{
+    position:absolute;
+    top:18px;
+    right:22px;
+    font-size:34px;
+    color:#fff;
+    cursor:pointer;
+}
+
+/* AGENT IMAGE */
+.cl-agent-box{
+    position:absolute;
+    left:50%;
+    bottom:-70px;
+    transform:translateX(-50%);
+}
+
+.cl-agent-box img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:8px solid #fff;
+    object-fit:cover;
+    background:#fff;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* CONTENT */
+.cl-popup-content{
+    padding:95px 35px 40px;
+    text-align:center;
+}
+
+.cl-popup-content h2{
+    font-size:44px;
+    color:#111;
+    margin-bottom:18px;
+    font-weight:700;
+}
+
+.cl-popup-content p{
+    font-size:23px;
+    line-height:1.7;
+    color:#222;
+    margin-bottom:45px;
+}
+
+/* ACTION BUTTONS */
+.cl-actions{
+    display:flex;
+    justify-content:space-around;
+}
+
+.cl-action-item{
+    text-align:center;
+}
+
+.cl-action-icon{
+    width:88px;
+    height:88px;
+    border-radius:50%;
+    background:#f04b1f;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:34px;
+    margin:auto;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(240,75,31,0.35);
+}
+
+.cl-action-icon:hover{
+    transform:translateY(-5px);
+}
+
+.cl-action-item span{
+    display:block;
+    margin-top:14px;
+    font-size:28px;
+    color:#222;
+    font-weight:600;
+}
+
+/* FORMS */
+.cl-form-popup{
+    width:480px;
+    background:#fff;
+    border-radius:24px;
+    overflow:hidden;
+    animation:popupShow 0.3s ease;
+}
+
+.cl-form-top{
+    background:linear-gradient(135deg,#ff5b2e,#f03d17);
+    color:#fff;
+    padding:28px;
+    position:relative;
+}
+
+.cl-form-top h3{
+    font-size:42px;
+}
+
+.cl-form-close{
+    position:absolute;
+    right:25px;
+    top:15px;
+    font-size:34px;
+    cursor:pointer;
+}
+
+.cl-form-body{
+    padding:30px;
+}
+
+.cl-form-body input,
+.cl-form-body textarea,
+.cl-form-body select{
+    width:100%;
+    margin-bottom:20px;
+    padding:18px;
+    border-radius:12px;
+    border:2px solid #e5e5e5;
+    font-size:19px;
+    outline:none;
+}
+
+.cl-form-body textarea{
+    height:140px;
+    resize:none;
+}
+
+.cl-submit-btn{
+    width:100%;
+    border:none;
+    background:#f04b1f;
+    color:#fff;
+    padding:18px;
+    border-radius:14px;
+    font-size:26px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+
+    .cl-popup{
+        width:100%;
+    }
+
+    .cl-popup-content h2{
+        font-size:32px;
+    }
+
+    .cl-popup-content p{
+        font-size:18px;
+    }
+
+    .cl-action-item span{
+        font-size:22px;
+    }
+
+    .cl-form-popup{
+        width:100%;
+    }
+
+    .cl-form-top h3{
+        font-size:30px;
+    }
+
+}
+
+</style>
+
+<!-- FLOAT BUTTONS -->
+<div class="cl-floating-buttons">
+
+    <!-- ADVISOR -->
+    <button class="cl-btn cl-advisor" onclick="openAdvisor()">
+        <i class="fa-solid fa-headset"></i>
+    </button>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/919999999999" target="_blank">
+        <button class="cl-btn cl-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </a>
+
+    <!-- CHAT -->
+    <button class="cl-btn cl-chat" onclick="openMainPopup()">
+        <i class="fa-solid fa-comments"></i>
+    </button>
+
+</div>
+
+<!-- ADVISOR FORM -->
+<div class="cl-popup-overlay" id="advisorPopup">
+
+    <div class="cl-form-popup">
+
+        <div class="cl-form-top">
+            <h3>Talk to Advisor</h3>
+
+            <span class="cl-form-close" onclick="closeAdvisor()">
+                &times;
+            </span>
+        </div>
+
+        <div class="cl-form-body">
+
+            <input type="text" placeholder="Full Name">
+
+            <input type="text" placeholder="Mobile Number">
+
+            <input type="email" placeholder="Email Address">
+
+            <select>
+                <option>Select Course</option>
+                <option>Full Stack Java</option>
+                <option>Python Full Stack</option>
+                <option>UI UX Design</option>
+                <option>Cyber Security</option>
+            </select>
+
+            <button class="cl-submit-btn">
+                Submit
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MAIN CALL / CHAT POPUP -->
+<div class="cl-popup-overlay" id="mainPopup">
+
+    <div class="cl-popup">
+
+        <div class="cl-popup-top">
+
+            <span class="cl-close" onclick="closeMainPopup()">
+                &times;
+            </span>
+
+            <!-- GIRL AGENT IMAGE -->
+            <div class="cl-agent-box">
+                <img src="https://img.freepik.com/free-photo/young-woman-working-call-center_23-2149288199.jpg" alt="">
+            </div>
+
+        </div>
+
+        <div class="cl-popup-content">
+
+            <h2>Coding Leaf</h2>
+
+            <p>
+                We are here to help you! Call or chat to connect with us right away.
+            </p>
+
+            <div class="cl-actions">
+
+                <!-- CALL -->
+                <div class="cl-action-item">
+
+                    <div class="cl-action-icon" onclick="openCallPopup()">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <span>Call</span>
+
+                </div>
+
+                <!-- CHAT -->
+                <div class="cl-action-item">
+
+                    <div class="cl-action-icon" onclick="openChatPopup()">
+                        <i class="fa-solid fa-message"></i>
+                    </div>
+
+                    <span>Chat</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CHAT FORM -->
+<div class="cl-popup-overlay" id="chatPopup">
+
+    <div class="cl-form-popup">
+
+        <div class="cl-form-top">
+
+            <h3>Chat with us now</h3>
+
+            <span class="cl-form-close" onclick="closeChatPopup()">
+                &times;
+            </span>
+
+        </div>
+
+        <div class="cl-form-body">
+
+            <input type="text" placeholder="Enter your name">
+
+            <input type="email" placeholder="Enter your email address">
+
+            <input type="text" placeholder="Enter your phone number">
+
+            <textarea placeholder="Type your message and hit Enter"></textarea>
+
+            <button class="cl-submit-btn">
+                Start Chat
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CALL FORM -->
+<div class="cl-popup-overlay" id="callPopup">
+
+    <div class="cl-form-popup">
+
+        <div class="cl-form-top">
+
+            <h3>Call us now</h3>
+
+            <span class="cl-form-close" onclick="closeCallPopup()">
+                &times;
+            </span>
+
+        </div>
+
+        <div class="cl-form-body">
+
+            <input type="text" placeholder="Enter your name">
+
+            <input type="email" placeholder="Enter your email address">
+
+            <input type="text" placeholder="Enter your phone number">
+
+            <a href="tel:+919999999999">
+
+                <button class="cl-submit-btn" type="button">
+                    <i class="fa-solid fa-phone"></i>
+                    &nbsp;
+                    Call Now
+                </button>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+/* MAIN */
+function openMainPopup(){
+    document.getElementById("mainPopup").style.display="flex";
+}
+
+function closeMainPopup(){
+    document.getElementById("mainPopup").style.display="none";
+}
+
+/* ADVISOR */
+function openAdvisor(){
+    document.getElementById("advisorPopup").style.display="flex";
+}
+
+function closeAdvisor(){
+    document.getElementById("advisorPopup").style.display="none";
+}
+
+/* CHAT */
+function openChatPopup(){
+    document.getElementById("chatPopup").style.display="flex";
+}
+
+function closeChatPopup(){
+    document.getElementById("chatPopup").style.display="none";
+}
+
+/* CALL */
+function openCallPopup(){
+    document.getElementById("callPopup").style.display="flex";
+}
+
+function closeCallPopup(){
+    document.getElementById("callPopup").style.display="none";
+}
+
+/* CLOSE ON OUTSIDE CLICK */
+window.onclick=function(e){
+
+    const advisor=document.getElementById("advisorPopup");
+    const main=document.getElementById("mainPopup");
+    const chat=document.getElementById("chatPopup");
+    const call=document.getElementById("callPopup");
+
+    if(e.target===advisor){
+        advisor.style.display="none";
+    }
+
+    if(e.target===main){
+        main.style.display="none";
+    }
+
+    if(e.target===chat){
+        chat.style.display="none";
+    }
+
+    if(e.target===call){
+        call.style.display="none";
+    }
+
+}
+<!-- ================= FLOATING CONTACT WIDGET END ================= -->
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Coding Leaf</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f8f8;
+}
+
+/* TOP BAR */
+
+.top-bar{
+    font-size:14px;
+}
+
+/* SEARCH */
+
+.search-box{
+    width:350px;
+}
+
+.search-box input{
+    border-radius:6px 0 0 6px;
+}
+
+.search-box button{
+    border-radius:0 6px 6px 0;
+}
+
+/* DOMAIN SECTION */
+
+.domains-section{
+    padding:60px 5%;
+}
+
+.domains-title{
+    text-align:center;
+    font-size:45px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.domains-title span{
+    color:#14b8d4;
+}
+
+.domains-subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:50px;
+    font-size:18px;
+}
+
+.domain-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.domain-card{
+    background:#fff;
+    border-radius:15px;
+    padding:40px 20px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.domain-card:hover{
+    transform:translateY(-8px);
+}
+
+.domain-card img{
+    width:70px;
+    height:70px;
+    margin-bottom:20px;
+}
+
+.domain-card h3{
+    font-size:22px;
+    color:#222;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.domain-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:576px){
+
+.domain-container{
+    grid-template-columns:1fr;
+}
+
+.search-box{
+    width:100%;
+    margin:20px 0;
+}
+
+.domains-title{
+    font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar bg-dark text-white py-2">
+
+<div class="container d-flex justify-content-between">
+
+<div>
+Blogs | New Batches | Hire From Us
+</div>
+
+<div>
+📞 +91 9876543210
+</div>
+
+</div>
+
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand d-flex align-items-center fw-bold fs-3"
+href="index.html">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"
+width="50"
+class="me-2">
+
+<span class="text-success">
+Coding Leaf
+</span>
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<form class="d-flex mx-auto search-box">
+
+<input class="form-control"
+type="search"
+placeholder="Search Courses">
+
+<button class="btn btn-warning">
+Search
+</button>
+
+</form>
+
+<ul class="navbar-nav ms-auto align-items-center">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+
+All Courses
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#">Java Full Stack</a></li>
+
+<li><a class="dropdown-item" href="#">Python Full Stack</a></li>
+
+<li><a class="dropdown-item" href="#">React JS</a></li>
+
+<li><a class="dropdown-item" href="#">DevOps</a></li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+About
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+Placements
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+Contact
+</a>
+</li>
+
+<li class="nav-item ms-3">
+
+<a href="#"
+class="btn btn-primary px-4">
+
+Login
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- DOMAINS SECTION -->
+
+<section class="domains-section">
+
+<h1 class="domains-title">
+Browse by <span>Domains</span>
+</h1>
+
+<p class="domains-subtitle">
+Explore new and trending free online courses.
+</p>
+
+<div class="domain-container">
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png">
+<h3>Full Stack</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/4144/4144513.png">
+<h3>Cloud Computing</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2166/2166635.png">
+<h3>Operating System</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2881/2881142.png">
+<h3>Software Testing</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png">
+<h3>Mulesoft</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<h3>Soft Skills</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+<h3>NASSCOM</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png">
+<h3>Data Science</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png">
+<h3>Digital Marketing</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3029/3029337.png">
+<h3>Analytics</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png">
+<h3>Automations</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png">
+<h3>Database</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
+<h3>DevOps</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+<h3>Mobile Technologies</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/6062/6062646.png">
+<h3>Programming</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2881/2881148.png">
+<h3>Web Development</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png">
+<h3>Frameworks</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135789.png">
+<h3>Placement Assistance</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3976/3976626.png">
+<h3>Internships</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5969/5969059.png">
+<h3>DevSecOps</h3>
+</div>
+
+<div class="domain-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135810.png">
+<h3>Workshops</h3>
+</div>
+
+</div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
